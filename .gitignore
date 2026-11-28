@@ -1,0 +1,8 @@
+﻿.godot/
+build/
+release/
+*.tmp
+*.TMP
+*.apk
+*.exe
+*.pck
